@@ -1,4 +1,4 @@
-# Privacy Policy - Engish
+# Privacy Policy - English
 Server Monitor for Linux does not collect, store, or transmit any personal data. No account is required, no analytics are gathered, and no advertising or tracking SDKs are included.
 
 All communication runs directly between your device and your server over SSH. Nothing is routed through developer-operated servers.
@@ -9,7 +9,7 @@ Dashboard preferences — which metrics to display
 
 Passwords and private keys are never written to disk.
 
-# Datenschutzerklärung
+# Datenschutzerklärung - German
 
 Server Monitor for Linux erfasst, speichert oder überträgt keinerlei personenbezogene Daten. Es ist kein Konto erforderlich, es werden keine Analysen durchgeführt und keine Werbe- oder Tracking-SDKs verwendet.
 
