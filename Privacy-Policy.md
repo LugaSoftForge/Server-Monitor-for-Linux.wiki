@@ -32,3 +32,7 @@ Server Monitor for Linux не собирает, не хранит и не пер
 - **Настройки панели** — выбор отображаемых метрик
 
 Пароли и приватные ключи никогда не сохраняются на диск.
+
+# Contact
+
+Oskar Schaffner [museen_apropos.1i@icloud.com](mailto:museen_apropos.1i@icloud.com)
