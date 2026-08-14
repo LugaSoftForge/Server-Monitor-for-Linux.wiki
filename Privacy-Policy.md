@@ -20,7 +20,7 @@ If you do not enable “Save password”, no password is written to disk at all.
 
 Nothing on this list ever leaves your device.
 
-Questions? **oskar_schaffner@icloud.com**
+## Contact: **oskar_schaffner@icloud.com**
 
 ---
 
@@ -40,7 +40,7 @@ Ohne aktivierte Option „Passwort speichern“ wird gar kein Passwort auf den G
 
 Nichts davon verlässt jemals Ihr Gerät.
 
-Fragen? **oskar_schaffner@icloud.com**
+## Kontakt: **oskar_schaffner@icloud.com**
 
 ---
 
@@ -60,4 +60,4 @@ Server Monitor for Linux не собирает, не хранит и не пер
 
 Ничто из перечисленного никогда не покидает ваше устройство.
 
-Вопросы? **oskar_schaffner@icloud.com**
+## Контакт: Oskar Schaffner **oskar_schaffner@icloud.com**
